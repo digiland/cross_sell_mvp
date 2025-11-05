@@ -1,0 +1,113 @@
+{
+  "model": "LinUCB",
+  "parameter": "alpha",
+  "timestamp": "2025-11-05T14:32:36.646310",
+  "n_iterations": 500,
+  "results": [
+    {
+      "alpha": 0.1,
+      "total_reward": 7.799999999999995,
+      "total_revenue": 22.696084166081103,
+      "purchases": 5,
+      "iterations": 500,
+      "avg_reward": 0.01559999999999999,
+      "avg_revenue": 0.045392168332162204,
+      "conversion_rate": 0.01
+    },
+    {
+      "alpha": 0.2,
+      "total_reward": 22.050000000000004,
+      "total_revenue": 147.96115270535608,
+      "purchases": 15,
+      "iterations": 500,
+      "avg_reward": 0.04410000000000001,
+      "avg_revenue": 0.2959223054107122,
+      "conversion_rate": 0.03
+    },
+    {
+      "alpha": 0.30000000000000004,
+      "total_reward": 30.900000000000016,
+      "total_revenue": 191.91640950610855,
+      "purchases": 22,
+      "iterations": 500,
+      "avg_reward": 0.061800000000000035,
+      "avg_revenue": 0.3838328190122171,
+      "conversion_rate": 0.044
+    },
+    {
+      "alpha": 0.4,
+      "total_reward": 25.100000000000016,
+      "total_revenue": 178.55753032524234,
+      "purchases": 17,
+      "iterations": 500,
+      "avg_reward": 0.05020000000000003,
+      "avg_revenue": 0.3571150606504847,
+      "conversion_rate": 0.034
+    },
+    {
+      "alpha": 0.5,
+      "total_reward": 31.900000000000013,
+      "total_revenue": 202.73325702107175,
+      "purchases": 23,
+      "iterations": 500,
+      "avg_reward": 0.06380000000000002,
+      "avg_revenue": 0.4054665140421435,
+      "conversion_rate": 0.046
+    },
+    {
+      "alpha": 0.6000000000000001,
+      "total_reward": 24.950000000000014,
+      "total_revenue": 181.18491602369767,
+      "purchases": 16,
+      "iterations": 500,
+      "avg_reward": 0.04990000000000003,
+      "avg_revenue": 0.3623698320473953,
+      "conversion_rate": 0.032
+    },
+    {
+      "alpha": 0.7000000000000001,
+      "total_reward": 30.15000000000002,
+      "total_revenue": 261.54595864181664,
+      "purchases": 21,
+      "iterations": 500,
+      "avg_reward": 0.06030000000000004,
+      "avg_revenue": 0.5230919172836332,
+      "conversion_rate": 0.042
+    },
+    {
+      "alpha": 0.8,
+      "total_reward": 19.650000000000013,
+      "total_revenue": 122.02213899525273,
+      "purchases": 13,
+      "iterations": 500,
+      "avg_reward": 0.03930000000000002,
+      "avg_revenue": 0.24404427799050546,
+      "conversion_rate": 0.026
+    },
+    {
+      "alpha": 0.9,
+      "total_reward": 28.750000000000018,
+      "total_revenue": 151.89241525701507,
+      "purchases": 20,
+      "iterations": 500,
+      "avg_reward": 0.05750000000000004,
+      "avg_revenue": 0.30378483051403016,
+      "conversion_rate": 0.04
+    },
+    {
+      "alpha": 1.0,
+      "total_reward": 26.250000000000014,
+      "total_revenue": 153.11106879377965,
+      "purchases": 17,
+      "iterations": 500,
+      "avg_reward": 0.052500000000000026,
+      "avg_revenue": 0.3062221375875593,
+      "conversion_rate": 0.034
+    }
+  ],
+  "best_config": {
+    "alpha": 0.5,
+    "avg_reward": 0.06380000000000002,
+    "conversion_rate": 0.046
+  }
+}

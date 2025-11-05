@@ -1,0 +1,103 @@
+{
+  "baseline_metrics": {
+    "total_subscribers": 99574,
+    "total_products": 84,
+    "total_recommendations": 0,
+    "total_feedback": 0,
+    "baseline_engagement_rate": 0.0,
+    "avg_recharges_per_subscriber": 1.0042782252395204,
+    "avg_spend_per_subscriber": 451.4504165876531,
+    "avg_frequency": 1.0042782252395204,
+    "products_with_usd": "51",
+    "products_with_zwg": "33"
+  },
+  "subscriber_types": {
+    "Prepaid": {
+      "count": 88709,
+      "avg_spend": 26.81008896344195,
+      "avg_frequency": 1.0048022184896686,
+      "avg_recency_days": 35.0
+    },
+    "Postpaid": {
+      "count": 10843,
+      "avg_spend": 3926.4329959360934,
+      "avg_frequency": 1.0,
+      "avg_recency_days": 35.0
+    },
+    "Staff": {
+      "count": 15,
+      "avg_spend": 7.641633728666666,
+      "avg_frequency": 1.0,
+      "avg_recency_days": 35.0
+    },
+    "Hybrid": {
+      "count": 7,
+      "avg_spend": 0.0,
+      "avg_frequency": 1.0,
+      "avg_recency_days": 35.0
+    }
+  },
+  "segments": {
+    "At Risk": {
+      "count": 0,
+      "pct": 0.0,
+      "avg_monetary": NaN,
+      "avg_frequency": NaN,
+      "avg_recency": NaN
+    },
+    "Potential": {
+      "count": 0,
+      "pct": 0.0,
+      "avg_monetary": NaN,
+      "avg_frequency": NaN,
+      "avg_recency": NaN
+    },
+    "Loyal": {
+      "count": 0,
+      "pct": 0.0,
+      "avg_monetary": NaN,
+      "avg_frequency": NaN,
+      "avg_recency": NaN
+    },
+    "VIP": {
+      "count": 0,
+      "pct": 0.0,
+      "avg_monetary": NaN,
+      "avg_frequency": NaN,
+      "avg_recency": NaN
+    }
+  },
+  "product_affinity": {
+    "DATA_BUNDLE": {
+      "total_products": 67,
+      "avg_price_usd": 16.658571428571427,
+      "popularity": "0",
+      "top_products": [
+        "ZWG 0.80 = Peak 4MB + O/Peak 1MB WhatsApp",
+        "ZWG 40.32 =Peak 240MB + O/Peak 5MB WhatsApp",
+        "ZWG 4 = Peak 20MB + O/Peak 5MB Facebook"
+      ]
+    },
+    "SMS": {
+      "total_products": 6,
+      "avg_price_usd": 1.1833333333333333,
+      "popularity": "0",
+      "top_products": [
+        "$0.15 = Peak 50 O/Peak 20",
+        "$0.35 = Peak 100 O/Peak 30",
+        "$0.75 = Peak 214 O/Peak 26"
+      ]
+    },
+    "VOICE_BUNDLE": {
+      "total_products": 11,
+      "avg_price_usd": 6.67,
+      "popularity": "0",
+      "top_products": [
+        "$0.50 = BOJ 30mins -24 Peak, 6 O/Peak",
+        "$3.50 = BOJ 250mins -140 On-Net, 28 Off Net, 82 O/Peak",
+        "$6.50 = BOJ 500mins -271 On-Net, 40 Off-Net 189 O/Peak"
+      ]
+    }
+  },
+  "timestamp": "2025-11-05T12:45:21.809940"
+}

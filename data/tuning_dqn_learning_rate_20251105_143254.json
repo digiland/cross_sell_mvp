@@ -1,0 +1,73 @@
+{
+  "model": "DQN",
+  "parameter": "learning_rate",
+  "timestamp": "2025-11-05T14:32:54.042826",
+  "n_episodes": 50,
+  "results": [
+    {
+      "learning_rate": 0.0001,
+      "batch_size": 32,
+      "epsilon_decay": 0.995,
+      "total_reward": 39.55,
+      "total_revenue": 302.14459708321505,
+      "purchases": 26,
+      "episodes": 50,
+      "avg_reward": 0.039549999999999995,
+      "avg_revenue": 0.30214459708321506,
+      "conversion_rate": 0.026
+    },
+    {
+      "learning_rate": 0.00031622776601683794,
+      "batch_size": 32,
+      "epsilon_decay": 0.995,
+      "total_reward": 43.0,
+      "total_revenue": 261.9938587423441,
+      "purchases": 28,
+      "episodes": 50,
+      "avg_reward": 0.043,
+      "avg_revenue": 0.2619938587423441,
+      "conversion_rate": 0.028
+    },
+    {
+      "learning_rate": 0.001,
+      "batch_size": 32,
+      "epsilon_decay": 0.995,
+      "total_reward": 60.30000000000002,
+      "total_revenue": 460.57844028596423,
+      "purchases": 41,
+      "episodes": 50,
+      "avg_reward": 0.06030000000000002,
+      "avg_revenue": 0.46057844028596423,
+      "conversion_rate": 0.041
+    },
+    {
+      "learning_rate": 0.0031622776601683794,
+      "batch_size": 32,
+      "epsilon_decay": 0.995,
+      "total_reward": 39.55000000000001,
+      "total_revenue": 272.388810748315,
+      "purchases": 26,
+      "episodes": 50,
+      "avg_reward": 0.03955000000000001,
+      "avg_revenue": 0.272388810748315,
+      "conversion_rate": 0.026
+    },
+    {
+      "learning_rate": 0.01,
+      "batch_size": 32,
+      "epsilon_decay": 0.995,
+      "total_reward": 43.449999999999996,
+      "total_revenue": 286.36426956612627,
+      "purchases": 29,
+      "episodes": 50,
+      "avg_reward": 0.043449999999999996,
+      "avg_revenue": 0.28636426956612626,
+      "conversion_rate": 0.029
+    }
+  ],
+  "best_config": {
+    "learning_rate": 0.001,
+    "avg_reward": 0.06030000000000002,
+    "conversion_rate": 0.041
+  }
+}
